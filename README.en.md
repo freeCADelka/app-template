@@ -1,5 +1,3 @@
-**English** | [Русский](README.md)
-
 # freeCADelka application template
 
 This Python demonstration normalizes whitespace in a designation: `"  Beam   B-1  "` → `Beam B-1`.
